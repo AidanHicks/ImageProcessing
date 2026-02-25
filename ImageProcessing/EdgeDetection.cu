@@ -51,7 +51,7 @@ Mat RunEdgeDetectionKernel(Mat img, Mat edgeImage, int timingBlocks, int timings
         for (int j = 0; j < timingsPerBlock; j++) {
 
             auto start = high_resolution_clock::now();
-            //<<< gridSize, blockSize >>> (device_inputImage, device_outputImage, width, height, step);
+            EdgeDetectKernel<<< gridSize, blockSize >>> (device_inputImage, device_outputImage, width, height, step);
             cudaDeviceSynchronize();
             auto end = high_resolution_clock::now();
             auto algoDuration = duration_cast<microseconds>(end - start).count();
