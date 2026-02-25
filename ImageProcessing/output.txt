@@ -1,0 +1,54 @@
+C:/Users/MESH USER/opencv/build/include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::buildMaps" is only partially overridden in class "cv::detail::AffineWarper"
+  class  AffineWarper : public PlaneWarper
+         ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+C:/Users/MESH USER/opencv/build/include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::warp" is only partially overridden in class "cv::detail::AffineWarper"
+  class  AffineWarper : public PlaneWarper
+         ^
+
+C:/Users/MESH USER/opencv/build/include\opencv2/stitching/detail/matchers.hpp(182): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::BestOf2NearestMatcher"
+  class  BestOf2NearestMatcher : public FeaturesMatcher
+         ^
+
+C:/Users/MESH USER/opencv/build/include\opencv2/stitching/detail/matchers.hpp(236): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::AffineBestOf2NearestMatcher"
+  class  AffineBestOf2NearestMatcher : public BestOf2NearestMatcher
+         ^
+
+C:/Users/MESH USER/opencv/build/include\opencv2/stitching/detail/blenders.hpp(100): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::FeatherBlender"
+  class  FeatherBlender : public Blender
+         ^
+
+C:/Users/MESH USER/opencv/build/include\opencv2/stitching/detail/blenders.hpp(127): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::MultiBandBlender"
+  class  MultiBandBlender : public Blender
+         ^
+
+C:/Users/MESH USER/opencv/build/include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::buildMaps" is only partially overridden in class "cv::detail::AffineWarper"
+  class  AffineWarper : public PlaneWarper
+         ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+C:/Users/MESH USER/opencv/build/include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::warp" is only partially overridden in class "cv::detail::AffineWarper"
+  class  AffineWarper : public PlaneWarper
+         ^
+
+C:/Users/MESH USER/opencv/build/include\opencv2/stitching/detail/matchers.hpp(182): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::BestOf2NearestMatcher"
+  class  BestOf2NearestMatcher : public FeaturesMatcher
+         ^
+
+C:/Users/MESH USER/opencv/build/include\opencv2/stitching/detail/matchers.hpp(236): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::AffineBestOf2NearestMatcher"
+  class  AffineBestOf2NearestMatcher : public BestOf2NearestMatcher
+         ^
+
+C:/Users/MESH USER/opencv/build/include\opencv2/stitching/detail/blenders.hpp(100): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::FeatherBlender"
+  class  FeatherBlender : public Blender
+         ^
+
+C:/Users/MESH USER/opencv/build/include\opencv2/stitching/detail/blenders.hpp(127): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::MultiBandBlender"
+  class  MultiBandBlender : public Blender
+         ^
+
+EdgeDetection.cu
+tmpxft_00005204_00000000-7_EdgeDetection.cudafe1.cpp

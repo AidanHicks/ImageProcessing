@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CudaCompile Include="EdgeDetection.cu">
+      <Filter>Source</Filter>
+    </CudaCompile>
+    <CudaCompile Include="Segmentation.cu">
+      <Filter>Source</Filter>
+    </CudaCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="EdgeDetection.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Main.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Segmentation.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Helper.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="EdgeDetection.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="EdgeDetection.cuh">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Helper.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Segmentation.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Segmentation.cuh">
+      <Filter>Headers</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{4ceb3964-6e80-4367-ae0e-4f56424a9d55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Headers">
+      <UniqueIdentifier>{c0216cef-0108-456d-b2be-a4758a0a329c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
